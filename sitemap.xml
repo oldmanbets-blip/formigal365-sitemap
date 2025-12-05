@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- PÁGINAS PRINCIPALES -->
+  <url><loc>https://www.formigal365.com/inicio</loc></url>
+  <url><loc>https://www.formigal365.com/home</loc></url>
+  <url><loc>https://www.formigal365.com/el-apartamento</loc></url>
+  <url><loc>https://www.formigal365.com/disponibilidad-y-precios</loc></url>
+
+  <!-- CONTENIDO SEO FORMIGAL -->
+  <url><loc>https://www.formigal365.com/restaurantes-en-formigal</loc></url>
+  <url><loc>https://www.formigal365.com/donde-alojarse-en-formigal</loc></url>
+  <url><loc>https://www.formigal365.com/consejos-para-esquiar-en-formigal-si-es-tu-primera-vez</loc></url>
+
+  <!-- URLs CON ACENTOS CORREGIDOS -->
+  <url><loc>https://www.formigal365.com/qu%C3%A9-hacer-en-formigal</loc></url>
+  <url><loc>https://www.formigal365.com/d%C3%B3nde-aparcar-en-formigal-gu%C3%ADa-completa</loc></url>
+
+  <!-- CÓMO LLEGAR -->
+  <url><loc>https://www.formigal365.com/c%C3%B3mo-llegar-a-formigal365</loc></url>
+
+  <!-- CONTACTO -->
+  <url><loc>https://www.formigal365.com/contacto</loc></url>
+
+  <!-- LEGAL -->
+  <url><loc>https://www.formigal365.com/condiciones-de-reserva-y-pol%C3%ADtica-de-cancelaci%C3%B3n</loc></url>
+  <url><loc>https://www.formigal365.com/pol%C3%ADtica-de-privacidad-y-condiciones-de-uso</loc></url>
+
+  <!-- MAPA DEL SITIO -->
+  <url><loc>https://www.formigal365.com/mapa-del-sitio</loc></url>
+
+  <!-- INGLÉS -->
+  <url><loc>https://www.formigal365.com/en-the-apartment</loc></url>
+  <url><loc>https://www.formigal365.com/en-availability-prices</loc></url>
+  <url><loc>https://www.formigal365.com/en-things-to-do-in-formigal</loc></url>
+  <url><loc>https://www.formigal365.com/en-how-to-get-here</loc></url>
+  <url><loc>https://www.formigal365.com/en-contact</loc></url>
+
+  <!-- FRANCÉS -->
+  <url><loc>https://www.formigal365.com/fr-accueil</loc></url>
+  <url><loc>https://www.formigal365.com/fr-lappartement</loc></url>
+  <url><loc>https://www.formigal365.com/fr-disponibilit%C3%A9-tarifs</loc></url>
+  <url><loc>https://www.formigal365.com/fr-que-faire-%C3%A0-formigal</loc></url>
+  <url><loc>https://www.formigal365.com/fr-comment-arriver</loc></url>
+  <url><loc>https://www.formigal365.com/fr-contact</loc></url>
+
+</urlset>
+
